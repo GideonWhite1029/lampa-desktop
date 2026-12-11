@@ -2888,8 +2888,8 @@
   var object$2 = {
     author: 'Yumata',
     github: 'https://github.com/yumata/lampa-source',
-    css_version: '3.5.2',
-    app_version: '3.5.2',
+    css_version: '3.5.3',
+    app_version: '3.5.3',
     cub_site: 'cub.best',
     apk_link_download: 'https://github.com/lampa-app/LAMPA/releases/download/v1.12.3/app-lite-release.apk'
   };
@@ -3411,7 +3411,7 @@
 
   var html$1I = "<div class=\"files\">\n    <div class=\"files__left\">\n        <div class=\"full-start__poster selector\">\n            <img src=\"{img}\" class=\"full-start__img\" />\n        </div>\n\n        <div class=\"files__info\">\n            <div class=\"files__title\">{title}</div>\n            <div class=\"files__title-original\">{original_title}</div>\n        </div>\n    </div>\n    <div class=\"files__body\">\n        \n    </div>\n</div>";
 
-  var html$1H = "<div class=\"about\">\n    <div>#{about_text}</div>\n\n\n    <div class=\"overhide\">\n        <div class=\"about__contacts\">\n            <div>\n                <small>#{about_channel}</small><br>\n                @lampa_channel\n            </div>\n\n            <div>\n                <small>#{about_group}</small><br>\n                @lampa_group\n            </div>\n\n            <div>\n                <small>#{about_version}</small><br>\n                <span class=\"version_app\"></span>\n            </div>\n\n            <div class=\"hide platform_android\">\n                <small>#{about_version} Android APK</small><br>\n                <span class=\"version_android\"></span>\n            </div>\n\n            <div>\n                <small>Hash</small><br>\n                <span>899c1cb352294388fdd23488c2df220f</span>\n            </div>\n\n            <div>\n                <small>Builded</small><br>\n                <span>2026-12-10 12:35</span>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"about__rules\">\n        <h3>#{termsofuse_t_01}</h3>\n\n        <p>#{termsofuse_t_02}</p>\n\n        <ol>\n            <li>\n                <h6>#{termsofuse_t_03}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_04}</p></li>\n\n                    <li><p>#{termsofuse_t_05}</p></li>\n\n                    <li><p>#{termsofuse_t_06}</p></li>\n\n                    <li><p>#{termsofuse_t_07}</p></li>\n                </ol>\n                \n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_08}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_09}</p></li>\n                    <li><p>#{termsofuse_t_10}</p></li>\n                </ol>\n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_11}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_12}</p></li>\n                    <li><p>#{termsofuse_t_13}</p></li>\n                </ol>\n            </li>\n        </ol>\n    </div>\n</div>";
+  var html$1H = "<div class=\"about\">\n    <div>#{about_text}</div>\n\n\n    <div class=\"overhide\">\n        <div class=\"about__contacts\">\n            <div>\n                <small>#{about_channel}</small><br>\n                @lampa_channel\n            </div>\n\n            <div>\n                <small>#{about_group}</small><br>\n                @lampa_group\n            </div>\n\n            <div>\n                <small>#{about_version}</small><br>\n                <span class=\"version_app\"></span>\n            </div>\n\n            <div class=\"hide platform_android\">\n                <small>#{about_version} Android APK</small><br>\n                <span class=\"version_android\"></span>\n            </div>\n\n            <div>\n                <small>Hash</small><br>\n                <span>f919061dca9f2eed7ff5dd0de3001f81</span>\n            </div>\n\n            <div>\n                <small>Builded</small><br>\n                <span>2026-12-11 15:54</span>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"about__rules\">\n        <h3>#{termsofuse_t_01}</h3>\n\n        <p>#{termsofuse_t_02}</p>\n\n        <ol>\n            <li>\n                <h6>#{termsofuse_t_03}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_04}</p></li>\n\n                    <li><p>#{termsofuse_t_05}</p></li>\n\n                    <li><p>#{termsofuse_t_06}</p></li>\n\n                    <li><p>#{termsofuse_t_07}</p></li>\n                </ol>\n                \n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_08}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_09}</p></li>\n                    <li><p>#{termsofuse_t_10}</p></li>\n                </ol>\n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_11}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_12}</p></li>\n                    <li><p>#{termsofuse_t_13}</p></li>\n                </ol>\n            </li>\n        </ol>\n    </div>\n</div>";
 
   var html$1G = "<div class=\"error\">\n    <div class=\"error__ico\"></div>\n    <div class=\"error__body\">\n        <div class=\"error__title\">{title}</div>\n        <div class=\"error__text\">{text}</div>\n    </div>\n</div>";
 
@@ -14405,7 +14405,7 @@
           var list = items.map(function (elem, index) {
             elem.title = elem.name;
             elem.template = 'selectbox_icon';
-            elem.icon = '<img src="' + Utils$1.protocol() + object$2.cub_domain + '/img/profiles/' + elem.icon + '.png" class="size-medium" />';
+            elem.icon = '<img src="' + Utils$1.protocol() + object$2.cub_domain + '/img/profiles/' + elem.icon + '.png" class="size-medium" style="border-radius: 100%;" />';
             elem.clone = clone[index];
             elem.subtitle = elem.main ? Lang.translate('account_profile_main') : elem.child ? Lang.translate('account_profile_child') + ' ' + '(' + Lang.translate('filter_rating_to') + ' ' + (elem.age || 12) + ')' : '';
             elem.selected = account.profile.id == elem.id;
@@ -19775,7 +19775,7 @@
           item: item
         };
         item.find('.selectbox-friend__name').text(friend.name || '');
-        Utils$1.imgLoad(item.find('.selectbox-friend__image'), avatar(friend.icon), function () {}, function (img) {
+        Utils$1.imgLoad(item.find('.selectbox-friend__image').css('border-radius', '100%'), avatar(friend.icon), function () {}, function (img) {
           img.src = './img/img_load.svg';
         });
         rows[friend.friend_id] = row;
@@ -19945,7 +19945,7 @@
         title: escapeHtml$3(request.name || ''),
         subtitle: Lang.translate('friends_wants'),
         template: 'selectbox_icon',
-        icon: '<img class="size-medium" src="' + avatar(request.icon) + '" />',
+        icon: '<img class="size-medium" src="' + avatar(request.icon) + '" style="border-radius: 100%;" />',
         request: request,
         onDraw: function onDraw(item) {
           // Select делает первую букву заглавной — ник показываем как есть
@@ -56986,7 +56986,8 @@
     node.on('hover:focus', function () {
       emit.onFocus(node[0]);
     }).on('hover:hover hover:touch', function () {
-      emit.onHover(node[0]);
+      // build() общий: не все экраны передают onHover
+      if (emit.onHover) emit.onHover(node[0]);
     }).on('hover:enter', function () {
       details(item, emit.onBack);
     });
@@ -57552,6 +57553,10 @@
             onFocus: function onFocus(node) {
               last = node;
               scroll.update($(node), true);
+            },
+            onHover: function onHover(node) {
+              // мышь / касание: после окна подробностей и смены вкладки фокус вернётся сюда
+              last = node;
             },
             onBack: function onBack() {
               Controller.toggle('content');
@@ -69668,36 +69673,46 @@
   }, // Новогодние
   {
     start: '12-20T00:00:00',
-    end: '01-04T23:59:00',
+    end: '01-07T23:59:00',
     name: 'snow'
   }, {
     start: '01-01T00:00:00',
-    end: '01-03T23:59:00',
+    end: '01-05T23:59:00',
     name: 'new-year'
   }, {
     start: '03-06T00:00:00',
     end: '03-10T23:59:00',
     name: 'womens-day'
   }];
+  /**
+   * Время 'MM-DDTHH:mm:ss' в указанном году по местному времени.
+   * Строку 'YYYY-MM-DDTHH:mm:ss' в new Date() не передаём: старые движки (ES5) считают её временем UTC,
+   * а некоторые не разбирают вовсе (Invalid Date).
+   */
+
+  function toTime(year, str) {
+    var parts = str.split(/[-T:]/).map(function (n) {
+      return parseInt(n, 10) || 0;
+    });
+    return new Date(year, parts[0] - 1, parts[1], parts[2] || 0, parts[3] || 0, parts[4] || 0).getTime();
+  }
 
   function init$2() {
     if (!window.lampa_settings.services) return;
+    var nowDate = new Date();
+    var now = nowDate.getTime();
+    var year = nowDate.getFullYear();
     events.forEach(function (event) {
-      var nowDate = new Date();
-      var now = nowDate.getTime();
-      var year = nowDate.getFullYear();
-      var start_time = new Date(year + '-' + event.start).getTime();
-      var end_time = new Date(year + '-' + event.end).getTime(); // событие пересекает границу года (например 12-20 -> 01-10)
+      var start_time = toTime(year, event.start);
+      var end_time = toTime(year, event.end); // событие пересекает границу года (например 12-20 -> 01-10)
 
-      var crossYear = end_time < start_time;
-
-      if (crossYear) {
+      if (end_time < start_time) {
         // конец в следующем году
-        end_time = new Date(year + 1 + '-' + event.end).getTime(); // если сейчас "январская" часть окна, то старт должен быть в прошлом году
+        end_time = toTime(year + 1, event.end); // если сейчас "январская" часть окна, то старт должен быть в прошлом году
 
         if (now < start_time) {
-          start_time = new Date(year - 1 + '-' + event.start).getTime();
-          end_time = new Date(year + '-' + event.end).getTime();
+          start_time = toTime(year - 1, event.start);
+          end_time = toTime(year, event.end);
         }
       }
 
@@ -70325,8 +70340,8 @@
     console.log('App', 'is PWA:', Utils$1.isPWA());
     console.log('App', 'platform:', Storage.get('platform', 'noname'));
     console.log('App', 'version:', object$2.app_version);
-    console.log('App', 'build date:', '2026-12-10 12:35');
-    console.log('App', 'hash', '899c1cb352294388fdd23488c2df220f');
+    console.log('App', 'build date:', '2026-12-11 15:54');
+    console.log('App', 'hash', 'f919061dca9f2eed7ff5dd0de3001f81');
     console.log('App', 'location:', location.href); // Записываем uid
 
     if (!Storage.get('lampa_uid', '')) Storage.set('lampa_uid', Utils$1.uid()); // Ренедрим лампу
