@@ -3411,7 +3411,7 @@
 
   var html$1I = "<div class=\"files\">\n    <div class=\"files__left\">\n        <div class=\"full-start__poster selector\">\n            <img src=\"{img}\" class=\"full-start__img\" />\n        </div>\n\n        <div class=\"files__info\">\n            <div class=\"files__title\">{title}</div>\n            <div class=\"files__title-original\">{original_title}</div>\n        </div>\n    </div>\n    <div class=\"files__body\">\n        \n    </div>\n</div>";
 
-  var html$1H = "<div class=\"about\">\n    <div>#{about_text}</div>\n\n\n    <div class=\"overhide\">\n        <div class=\"about__contacts\">\n            <div>\n                <small>#{about_channel}</small><br>\n                @lampa_channel\n            </div>\n\n            <div>\n                <small>#{about_group}</small><br>\n                @lampa_group\n            </div>\n\n            <div>\n                <small>#{about_version}</small><br>\n                <span class=\"version_app\"></span>\n            </div>\n\n            <div class=\"hide platform_android\">\n                <small>#{about_version} Android APK</small><br>\n                <span class=\"version_android\"></span>\n            </div>\n\n            <div>\n                <small>Hash</small><br>\n                <span>836d47cb21c1b4b124dcea35f8330471</span>\n            </div>\n\n            <div>\n                <small>Builded</small><br>\n                <span>2026-12-13 09:02</span>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"about__rules\">\n        <h3>#{termsofuse_t_01}</h3>\n\n        <p>#{termsofuse_t_02}</p>\n\n        <ol>\n            <li>\n                <h6>#{termsofuse_t_03}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_04}</p></li>\n\n                    <li><p>#{termsofuse_t_05}</p></li>\n\n                    <li><p>#{termsofuse_t_06}</p></li>\n\n                    <li><p>#{termsofuse_t_07}</p></li>\n                </ol>\n                \n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_08}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_09}</p></li>\n                    <li><p>#{termsofuse_t_10}</p></li>\n                </ol>\n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_11}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_12}</p></li>\n                    <li><p>#{termsofuse_t_13}</p></li>\n                </ol>\n            </li>\n        </ol>\n    </div>\n</div>";
+  var html$1H = "<div class=\"about\">\n    <div>#{about_text}</div>\n\n\n    <div class=\"overhide\">\n        <div class=\"about__contacts\">\n            <div>\n                <small>#{about_channel}</small><br>\n                @lampa_channel\n            </div>\n\n            <div>\n                <small>#{about_group}</small><br>\n                @lampa_group\n            </div>\n\n            <div>\n                <small>#{about_version}</small><br>\n                <span class=\"version_app\"></span>\n            </div>\n\n            <div class=\"hide platform_android\">\n                <small>#{about_version} Android APK</small><br>\n                <span class=\"version_android\"></span>\n            </div>\n\n            <div>\n                <small>Hash</small><br>\n                <span>80f92e5289a694472a5ee31f2e8d6a1a</span>\n            </div>\n\n            <div>\n                <small>Builded</small><br>\n                <span>2026-12-18 16:06</span>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"about__rules\">\n        <h3>#{termsofuse_t_01}</h3>\n\n        <p>#{termsofuse_t_02}</p>\n\n        <ol>\n            <li>\n                <h6>#{termsofuse_t_03}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_04}</p></li>\n\n                    <li><p>#{termsofuse_t_05}</p></li>\n\n                    <li><p>#{termsofuse_t_06}</p></li>\n\n                    <li><p>#{termsofuse_t_07}</p></li>\n                </ol>\n                \n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_08}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_09}</p></li>\n                    <li><p>#{termsofuse_t_10}</p></li>\n                </ol>\n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_11}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_12}</p></li>\n                    <li><p>#{termsofuse_t_13}</p></li>\n                </ol>\n            </li>\n        </ol>\n    </div>\n</div>";
 
   var html$1G = "<div class=\"error\">\n    <div class=\"error__ico\"></div>\n    <div class=\"error__body\">\n        <div class=\"error__title\">{title}</div>\n        <div class=\"error__text\">{text}</div>\n    </div>\n</div>";
 
@@ -3724,7 +3724,7 @@
    * @returns {jQuery|string} - jQuery объект или строка
    */
 
-  function get$g(name) {
+  function get$h(name) {
     var vars = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
     var like_static = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : false;
     var tpl = templates[name];
@@ -3753,7 +3753,7 @@
 
     if (!created[name]) {
       // создаём чистый шаблон без переменных
-      var raw = get$g(name, {}, false)[0];
+      var raw = get$h(name, {}, false)[0];
       created[name] = raw.cloneNode(true); // кэшируем "чистый" DOM
     } // клонируем кэш
 
@@ -3973,7 +3973,7 @@
   }
 
   var Template = {
-    get: get$g,
+    get: get$h,
     js: js,
     add: add$i,
     all: all$5,
@@ -6809,7 +6809,7 @@
     canvas.height = height;
   }
 
-  function get$f(img) {
+  function get$g(img) {
     reset$3(30, 17);
     var ratio = Math.max(canvas.width / img.width, canvas.height / img.height);
     var nw = img.width * ratio,
@@ -6982,7 +6982,7 @@
   }
 
   var Color = {
-    get: get$f,
+    get: get$g,
     extract: extract$4,
     palette: palette,
     rgba: rgba$1,
@@ -12807,7 +12807,7 @@
     return Utils$1.protocol() + object$2.cub_domain + '/api/';
   }
 
-  function load$6(path) {
+  function load$7(path) {
     var params = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
     var post = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : false;
     return new Promise(function (resolve, reject) {
@@ -12832,7 +12832,7 @@
 
   function persons(success, error) {
     if (permit.access && !window.lampa_settings.disable_features.persons) {
-      load$6('person/list').then(function (data) {
+      load$7('person/list').then(function (data) {
         Storage.set('person_subscribes_id', data.results.map(function (a) {
           return a.person_id;
         }));
@@ -12847,7 +12847,7 @@
     if (permit.access) {
       var token = permit.token; // token_update=1 — Lampa умеет заменить старый токен (вход до появления сессий в CUB) на новый, привязанный к сессии устройства
 
-      load$6('users/get?device_name=' + decodeURIComponent(Storage.get('device_name')) + '&token_update=1').then(function (data) {
+      load$7('users/get?device_name=' + decodeURIComponent(Storage.get('device_name')) + '&token_update=1').then(function (data) {
         // за время запроса могли выйти или сменить аккаунт — тогда новый токен не нужен
         if (data.token_update && permit.token === token) {
           var account = permit.account;
@@ -12869,12 +12869,12 @@
 
 
   function logout() {
-    load$6('users/logout', {}, {})["catch"](function () {});
+    load$7('users/logout', {}, {})["catch"](function () {});
   }
 
   function plugins(call) {
     if (permit.access) {
-      load$6('plugins/all', {
+      load$7('plugins/all', {
         timeout: 3000
       }).then(function (result) {
         if (result.secuses) {
@@ -12891,7 +12891,7 @@
 
   function pluginToggle(plugin, status) {
     if (permit.access) {
-      load$6((plugin.author ? 'extensions' : 'plugins') + '/status', {}, {
+      load$7((plugin.author ? 'extensions' : 'plugins') + '/status', {}, {
         id: plugin.id,
         status: status
       })["catch"](function () {});
@@ -12901,7 +12901,7 @@
   function notices(call) {
     if (permit.access) {
       // советы друзей CUB отдаёт только тем, кто их понимает (NoticeCub.friendRecommend)
-      load$6('notice/all' + (window.lampa_settings.disable_features.friends ? '' : '?with=friend_recommend'), {
+      load$7('notice/all' + (window.lampa_settings.disable_features.friends ? '' : '?with=friend_recommend'), {
         cache: 1000 * 60 * 10
       }).then(function (result) {
         if (result.secuses) {
@@ -12922,7 +12922,7 @@
     var error = arguments.length > 2 ? arguments[2] : undefined;
 
     if (permit.access) {
-      load$6('notifications/all').then(function (result) {
+      load$7('notifications/all').then(function (result) {
         if (params.to_card_subscribe) {
           var cards = [];
           result.notifications.forEach(function (n) {
@@ -12953,7 +12953,7 @@
     var error = arguments.length > 2 ? arguments[2] : undefined;
 
     if (permit.access && params.voice) {
-      load$6('notifications/add', {}, {
+      load$7('notifications/add', {}, {
         voice: params.voice,
         data: JSON.stringify(Utils$1.clearCard(params.card)),
         episode: params.episode,
@@ -12986,7 +12986,7 @@
       var group = '&group=' + (params.group == 'card' ? 'card' : 'day') + '&tz=' + new Date().getTimezoneOffset(); // friend_id — история друга (friends/history, тот же формат)
 
       var path = params.friend_id ? 'friends/history?friend_id=' + parseInt(params.friend_id) + '&page=' : 'history/list?page=';
-      load$6(path + page + type + group).then(function (result) {
+      load$7(path + page + type + group).then(function (result) {
         var results = (result.history || []).map(function (item) {
           var card = Arrays.clone(item.card || {});
           card.watch_history = {
@@ -13027,7 +13027,7 @@
 
   function watchHistoryCard(card_id, success, error) {
     if (permit.access) {
-      load$6('history/card?card_id=' + encodeURIComponent(card_id)).then(function (result) {
+      load$7('history/card?card_id=' + encodeURIComponent(card_id)).then(function (result) {
         success(result.history || []);
       })["catch"](error ? error : function () {});
     } else if (error) error({
@@ -13039,7 +13039,7 @@
     url: url$5,
     watchHistory: watchHistory,
     watchHistoryCard: watchHistoryCard,
-    load: load$6,
+    load: load$7,
     user: user,
     logout: logout,
     persons: persons,
@@ -14136,7 +14136,7 @@
    */
 
 
-  function get$e(params) {
+  function get$f(params) {
     return bookmarks.filter(function (elem) {
       return elem.type == params.type;
     }).map(function (elem) {
@@ -14291,7 +14291,7 @@
     clear: clear$d,
     trash: trash,
     restore: restore$2,
-    get: get$e,
+    get: get$f,
     all: all$4,
     sync: sync$1,
     find: find$3
@@ -14428,7 +14428,8 @@
                   value: '',
                   free: true,
                   nosave: true,
-                  nomic: true
+                  nomic: true,
+                  confirmOnly: true
                 }, function (name) {
                   Controller.toggle(controller);
 
@@ -16928,7 +16929,7 @@
    */
 
 
-  function get$d(elem, callback) {
+  function get$e(elem, callback) {
     var fid = data$2.filter(function (e) {
       return e.id == elem.id;
     });
@@ -17075,7 +17076,7 @@
 
   var TimeTable = {
     init: init$1f,
-    get: get$d,
+    get: get$e,
     add: add$c,
     all: all$3,
     update: update$b,
@@ -18291,7 +18292,7 @@
     return u + (/\?/.test(u) ? '&' : '?') + params;
   }
 
-  function get$c(method) {
+  function get$d(method) {
     var params = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
     var oncomplete = arguments.length > 2 ? arguments[2] : undefined;
     var onerror = arguments.length > 3 ? arguments[3] : undefined;
@@ -18399,35 +18400,35 @@
     var onerror = arguments.length > 2 ? arguments[2] : undefined;
     var parts_limit = 6;
     var parts_data = [function (call) {
-      get$c(nowPlaying('movie/now_playing'), params, function (json) {
+      get$d(nowPlaying('movie/now_playing'), params, function (json) {
         json.title = Lang.translate('title_now_watch');
         call(json);
       }, call, {
         life: day$1 * 2
       });
     }, function (call) {
-      get$c('trending/movie/day', params, function (json) {
+      get$d('trending/movie/day', params, function (json) {
         json.title = Lang.translate('title_trend_day');
         call(json);
       }, call, {
         life: day$1 * 2
       });
     }, function (call) {
-      get$c('trending/movie/week', params, function (json) {
+      get$d('trending/movie/week', params, function (json) {
         json.title = Lang.translate('title_trend_week');
         call(json);
       }, call, {
         life: day$1 * 3
       });
     }, function (call) {
-      get$c('movie/upcoming', params, function (json) {
+      get$d('movie/upcoming', params, function (json) {
         json.title = Lang.translate('title_upcoming');
         call(json);
       }, call, {
         life: day$1 * 7
       });
     }, function (call) {
-      get$c('movie/popular', params, function (json) {
+      get$d('movie/popular', params, function (json) {
         json.title = Lang.translate('title_popular_movie');
         json.icon_svg = Template.string('icon_fire');
         json.icon_bgcolor = '#fff';
@@ -18440,7 +18441,7 @@
         life: day$1 * 3
       });
     }, function (call) {
-      get$c('trending/tv/week', params, function (json) {
+      get$d('trending/tv/week', params, function (json) {
         json.title = Lang.translate('title_popular_tv');
         json.icon_svg = Template.string('icon_fire');
         json.icon_bgcolor = '#fff';
@@ -18453,7 +18454,7 @@
         life: day$1 * 3
       });
     }, function (call) {
-      get$c('movie/top_rated', params, function (json) {
+      get$d('movie/top_rated', params, function (json) {
         json.title = Lang.translate('title_top_movie');
         json.icon_svg = Template.string('icon_top');
         json.icon_bgcolor = '#e02129';
@@ -18465,7 +18466,7 @@
         life: day$1 * 7
       });
     }, function (call) {
-      get$c('tv/top_rated', params, function (json) {
+      get$d('tv/top_rated', params, function (json) {
         json.title = Lang.translate('title_top_tv');
         json.icon_svg = Template.string('icon_top');
         json.icon_bgcolor = '#e02129';
@@ -18487,7 +18488,7 @@
     Arrays.insert(parts_data, 0, Api.partPersons(parts_data, parts_limit, 'movie', start_shuffle));
     genres$1.movie.forEach(function (genre) {
       var event = function event(call) {
-        get$c('discover/movie?with_genres=' + genre.id, params, function (json) {
+        get$d('discover/movie?with_genres=' + genre.id, params, function (json) {
           json.title = Lang.translate(genre.title.replace(/[^a-z_]/g, ''));
           call(json);
         }, call, {
@@ -18515,7 +18516,7 @@
     var parts_limit = 6;
     var parts_data = [function (call) {
       if (params.url == 'movie') {
-        get$c(nowPlaying('discover/' + params.url + '?with_release_type=1'), params, function (json) {
+        get$d(nowPlaying('discover/' + params.url + '?with_release_type=1'), params, function (json) {
           json.title = Lang.translate('title_now_watch');
           call(json);
         }, call, {
@@ -18523,7 +18524,7 @@
         });
       } else call();
     }, function (call) {
-      get$c(params.url == 'movie' ? 'trending/movie/week' : 'trending/tv/week', params, function (json) {
+      get$d(params.url == 'movie' ? 'trending/movie/week' : 'trending/tv/week', params, function (json) {
         json.title = Lang.translate('title_popular');
         json.icon_svg = Template.string('icon_fire');
         json.icon_bgcolor = '#fff';
@@ -18536,7 +18537,7 @@
         life: day$1 * 3
       });
     }, function (call) {
-      get$c('discover/' + params.url + '?' + (params.url == 'movie' ? 'primary_release_year' : 'first_air_date_year') + '=' + (new Date().getFullYear() - 1), params, function (json) {
+      get$d('discover/' + params.url + '?' + (params.url == 'movie' ? 'primary_release_year' : 'first_air_date_year') + '=' + (new Date().getFullYear() - 1), params, function (json) {
         json.title = Lang.translate('title_last_year');
         call(json);
       }, call, {
@@ -18548,7 +18549,7 @@
       var reg = params.url == 'movie' ? 'primary_release_date' : 'first_air_date';
       lte = reg + '.lte=' + lte;
       gte = reg + '.gte=' + gte;
-      get$c('discover/' + params.url + '?' + lte + '&' + gte, params, function (json) {
+      get$d('discover/' + params.url + '?' + lte + '&' + gte, params, function (json) {
         json.title = Lang.translate('title_worth_rewatch');
         call(json);
       }, call, {
@@ -18560,7 +18561,7 @@
       var reg = params.url == 'movie' ? 'primary_release_date' : 'first_air_date';
       lte = reg + '.lte=' + lte;
       gte = reg + '.gte=' + gte;
-      get$c('discover/' + params.url + '?' + lte + '&' + gte + '&vote_average.gte=8&vote_average.lte=9', params, function (json) {
+      get$d('discover/' + params.url + '?' + lte + '&' + gte + '&vote_average.gte=8&vote_average.lte=9', params, function (json) {
         json.title = Lang.translate('title_hight_voite');
         json.icon_svg = Template.string('icon_star');
         json.icon_bgcolor = '#fff';
@@ -18576,14 +18577,14 @@
       if (params.genres) return call();
 
       if (params.url == 'tv') {
-        get$c('trending/tv/week', params, function (json) {
+        get$d('trending/tv/week', params, function (json) {
           json.title = Lang.translate('title_this_week');
           call(json);
         }, call, {
           life: day$1 * 3
         });
       } else {
-        get$c('movie/upcoming', params, function (json) {
+        get$d('movie/upcoming', params, function (json) {
           json.title = Lang.translate('title_upcoming');
           json.results.forEach(function (card) {
             card.params = {
@@ -18613,7 +18614,7 @@
     if (fullcat) {
       genres$1[params.url].forEach(function (genre) {
         var event = function event(call) {
-          get$c('discover/' + params.url + '?with_genres=' + genre.id, params, function (json) {
+          get$d('discover/' + params.url + '?with_genres=' + genre.id, params, function (json) {
             json.title = Lang.translate(genre.title.replace(/[^a-z_]/g, ''));
             call(json);
           }, call, {
@@ -18633,7 +18634,7 @@
       gte = reg + '.gte=' + gte;
 
       var eventYear = function eventYear(call) {
-        get$c('discover/' + params.url + '?' + gte + '&' + lte, params, function (json) {
+        get$d('discover/' + params.url + '?' + gte + '&' + lte, params, function (json) {
           json.title = Lang.translate('title_best_of_' + year);
           call(json);
         }, call, {
@@ -18644,7 +18645,7 @@
       parts_data.push(eventYear);
 
       var eventComedy = function eventComedy(call) {
-        get$c('discover/' + params.url + '?' + gte + '&' + lte + '&with_genres=35', params, function (json) {
+        get$d('discover/' + params.url + '?' + gte + '&' + lte + '&with_genres=35', params, function (json) {
           json.title = Lang.translate('title_comedy_of_' + year);
           call(json);
         }, call, {
@@ -18675,7 +18676,7 @@
       return list.indexOf(language) == index;
     }).join(',');
     if (Utils$1.dcma(params.method, params.id)) return onerror();
-    get$c(params.method + '/' + params.id + '?append_to_response=content_ratings,release_dates,external_ids,keywords,alternative_titles,images&include_image_language=' + image_languages, params, function (json) {
+    get$d(params.method + '/' + params.id + '?append_to_response=content_ratings,release_dates,external_ids,keywords,alternative_titles,images&include_image_language=' + image_languages, params, function (json) {
       var _json$overview;
 
       json.source = 'tmdb';
@@ -18685,7 +18686,7 @@
       }
 
       if (!((_json$overview = json.overview) !== null && _json$overview !== void 0 && _json$overview.trim()) && Storage.field('tmdb_lang') !== 'en') {
-        get$c(params.method + '/' + params.id, {
+        get$d(params.method + '/' + params.id, {
           langs: 'en'
         }, function (enjson) {
           var _enjson$overview;
@@ -18700,7 +18701,7 @@
 
       if (params.method == 'tv') {
         var season = Utils$1.countSeasons(json);
-        get$c('tv/' + json.id + '/season/' + season, {}, function (ep) {
+        get$d('tv/' + json.id + '/season/' + season, {}, function (ep) {
           status.append('episodes', ep);
         }, status.error.bind(status), {
           life: day$1 * 3
@@ -18708,7 +18709,7 @@
       } else status.need--;
 
       if (json.belongs_to_collection) {
-        get$c('collection/' + json.belongs_to_collection.id, {}, function (collection) {
+        get$d('collection/' + json.belongs_to_collection.id, {}, function (collection) {
           collection.results = collection.parts.slice(0, 19);
           status.append('collection', collection);
         }, status.error.bind(status), {
@@ -18725,17 +18726,17 @@
     });
 
     if (!permit.child_small) {
-      get$c(params.method + '/' + params.id + '/credits', params, function (json) {
+      get$d(params.method + '/' + params.id + '/credits', params, function (json) {
         status.append('persons', json);
       }, status.error.bind(status), {
         life: day$1 * 7
       });
-      get$c(params.method + '/' + params.id + '/recommendations', params, function (json) {
+      get$d(params.method + '/' + params.id + '/recommendations', params, function (json) {
         status.append('recomend', json);
       }, status.error.bind(status), {
         life: day$1 * 7
       });
-      get$c(params.method + '/' + params.id + '/similar', params, function (json) {
+      get$d(params.method + '/' + params.id + '/similar', params, function (json) {
         status.append('simular', json);
       }, status.error.bind(status), {
         life: day$1 * 7
@@ -18786,7 +18787,7 @@
       });
     };
 
-    get$c(params.method + '/' + params.id + '/videos', {
+    get$d(params.method + '/' + params.id + '/videos', {
       langs: Storage.field('tmdb_lang')
     }, function (json) {
       status.append('one', json);
@@ -18795,7 +18796,7 @@
     });
 
     if (lg !== 'en') {
-      get$c(params.method + '/' + params.id + '/videos', {
+      get$d(params.method + '/' + params.id + '/videos', {
         langs: 'en'
       }, function (json) {
         status.append('two', json);
@@ -18839,17 +18840,17 @@
       oncomplete(items);
     };
 
-    get$c('search/movie', params, function (json) {
+    get$d('search/movie', params, function (json) {
       json.title = Lang.translate('menu_movies');
       json.type = 'movie';
       status.append('movie', json);
     }, status.error.bind(status));
-    get$c('search/tv', params, function (json) {
+    get$d('search/tv', params, function (json) {
       json.title = Lang.translate('menu_tv');
       json.type = 'tv';
       status.append('tv', json);
     }, status.error.bind(status));
-    get$c('search/person', params, function (json) {
+    get$d('search/person', params, function (json) {
       json.title = Lang.translate('title_actors');
       json.type = 'person';
       json.results.forEach(function (person) {
@@ -19012,14 +19013,14 @@
     };
 
     if (!params.only_credits) {
-      get$c('person/' + params.id, params, function (json) {
+      get$d('person/' + params.id, params, function (json) {
         status.append('person', json);
       }, status.error.bind(status), {
         life: day$1 * 7
       });
     }
 
-    get$c('person/' + params.id + '/combined_credits', params, function (json) {
+    get$d('person/' + params.id + '/combined_credits', params, function (json) {
       status.append('credits', json);
     }, status.error.bind(status), {
       life: day$1 * 7
@@ -19090,7 +19091,7 @@
     var params = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
     var oncomplete = arguments.length > 1 ? arguments[1] : undefined;
     var onerror = arguments.length > 2 ? arguments[2] : undefined;
-    get$c((params.type || 'tv') + '/' + params.id + '/external_ids', params, oncomplete, onerror, {
+    get$d((params.type || 'tv') + '/' + params.id + '/external_ids', params, oncomplete, onerror, {
       life: day$1 * 7
     });
   }
@@ -19098,7 +19099,7 @@
   function external_imdb_id() {
     var params = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
     var oncomplete = arguments.length > 1 ? arguments[1] : undefined;
-    get$c(params.type + '/' + params.id + '/external_ids', params, function (ids) {
+    get$d(params.type + '/' + params.id + '/external_ids', params, function (ids) {
       oncomplete(ids.imdb_id || '');
     }, function () {
       oncomplete('');
@@ -19143,17 +19144,17 @@
       } else onerror();
     };
 
-    get$c('company/' + params.id, params, function (json) {
+    get$d('company/' + params.id, params, function (json) {
       status.append('company', json);
     }, status.error.bind(status), {
       life: day$1 * 7
     });
-    get$c('discover/movie?sort_by=vote_count.desc&with_companies=' + params.id, params, function (json) {
+    get$d('discover/movie?sort_by=vote_count.desc&with_companies=' + params.id, params, function (json) {
       status.append('movie', json);
     }, status.error.bind(status), {
       life: day$1 * 7
     });
-    get$c('discover/tv?sort_by=vote_count.desc&with_companies=' + params.id, params, function (json) {
+    get$d('discover/tv?sort_by=vote_count.desc&with_companies=' + params.id, params, function (json) {
       status.append('tv', json);
     }, status.error.bind(status), {
       life: day$1 * 7
@@ -19164,7 +19165,7 @@
     var status = new Status(from.length);
     status.onComplite = oncomplete;
     from.forEach(function (season) {
-      get$c('tv/' + tv.id + '/season/' + season, {}, function (json) {
+      get$d('tv/' + tv.id + '/season/' + season, {}, function (json) {
         status.append('' + season, json);
       }, status.error.bind(status), {
         life: day$1 * 3
@@ -19500,7 +19501,7 @@
     seasons: seasons$2,
     find: find$2,
     external_ids: external_ids,
-    get: get$c,
+    get: get$d,
     menuCategory: menuCategory$2,
     discovery: discovery$2,
     parsePG: parsePG,
@@ -19804,7 +19805,7 @@
    */
 
 
-  function load$5() {
+  function load$6() {
     return Api$1.load('friends/list');
   }
   /**
@@ -19823,7 +19824,7 @@
       Loading$1.stop();
       Controller.toggle(enabled);
     });
-    load$5().then(function (result) {
+    load$6().then(function (result) {
       Loading$1.stop();
       if (!result || !result.secuses) return error$2(result, enabled);
       build$b(result, enabled);
@@ -19921,7 +19922,7 @@
 
   function refresh$1() {
     if (!Select.opened() || !current$2 || !current$2.friends) return stop$5();
-    load$5().then(function (result) {
+    load$6().then(function (result) {
       if (!timer$a || !result || !result.secuses) return;
       var incoming = result.incoming || [];
       (result.friends || []).forEach(function (friend) {
@@ -20086,7 +20087,7 @@
       Loading$1.stop();
       Controller.toggle(enabled);
     });
-    load$5().then(function (result) {
+    load$6().then(function (result) {
       Loading$1.stop();
       if (!result || !result.secuses) return error$2(result, enabled);
       picker(card, card_id, sort(result.friends || []), enabled);
@@ -20914,6 +20915,95 @@
     render: render$k
   };
 
+  var RESERVE = 120;
+  var ready$3 = {}; // aud → {token, user, time, life} полученные пропуска, только в памяти
+
+  var waiting$1 = {}; // aud → {user, promise} запросы в пути
+
+  function userId() {
+    return permit.account.id || permit.account.email;
+  }
+  /**
+   * Действует ли полученный пропуск. Срок считаем от момента запроса: часы телевизора часто врут,
+   * сравнивать их с exp внутри пропуска нельзя. Часы перевели назад — сколько прошло, неизвестно, берём новый
+   */
+
+
+  function actual(item) {
+    var passed = Date.now() - item.time;
+    return item.user === userId() && passed >= 0 && passed < item.life;
+  }
+
+  function load$5(aud, user) {
+    return new Promise(function (resolve, reject) {
+      var time = Date.now(); // свой Reguest, а не Api.load: Api.clear() отменяет все запросы общего, и плагин не дождался бы ответа
+
+      var network = new Request();
+      network.silent(Api$1.url() + 'integrations/token', function (result) {
+        // пока ждали ответ, вышли или сменили аккаунт — чужой пропуск не отдаём
+        if (!permit.access || userId() !== user) return reject({
+          decode_code: 403
+        });
+        if (!result || !result.token) return reject({
+          decode_code: 500
+        });
+        ready$3[aud] = {
+          token: result.token,
+          user: user,
+          time: time,
+          life: ((parseInt(result.expires_in) || 0) - RESERVE) * 1000
+        };
+        resolve(result.token);
+      }, reject, {
+        aud: aud
+      }, {
+        headers: {
+          token: permit.token
+        },
+        timeout: 8000
+      });
+    });
+  }
+  /**
+   * Пропуск CUB для сервера плагина: короткоживущий JWT, по которому сервер проверяет, что запрос от вошедшего пользователя,
+   * и ставит ему лимит. Токен аккаунта для этого не нужен и передавать его никуда нельзя.
+   * Вызывать перед каждым запросом к своему серверу: пропуск хранится в памяти и сам обновляется
+   * @param {string} aud - домен сервера плагина без протокола, порта и пути: 'api.example.com'
+   * @param {boolean} refresh - взять новый, даже если прежний ещё действует (сервер плагина его не принял)
+   * @returns {Promise<string>} ошибка — объект с decode_code: 403 или 700 — нет входа в CUB, 400 — неверный домен, 429 — слишком часто
+   */
+
+
+  function get$c(aud, refresh) {
+    aud = ((aud || '') + '').trim().toLowerCase();
+    if (!permit.access) return Promise.reject({
+      decode_code: 403
+    });
+    if (!aud) return Promise.reject({
+      decode_code: 400
+    });
+    var user = userId();
+    if (!refresh && ready$3[aud] && actual(ready$3[aud])) return Promise.resolve(ready$3[aud].token); // несколько вызовов подряд ждут один запрос
+
+    if (waiting$1[aud] && waiting$1[aud].user === user) return waiting$1[aud].promise;
+    var wait = {
+      user: user
+    };
+
+    var done = function done() {
+      if (waiting$1[aud] === wait) delete waiting$1[aud];
+    };
+
+    waiting$1[aud] = wait;
+    wait.promise = load$5(aud, user);
+    wait.promise.then(done, done);
+    return wait.promise;
+  }
+
+  var PluginToken = {
+    get: get$c
+  };
+
   var network$9 = new Request();
   var user_data;
   /**
@@ -21008,6 +21098,7 @@
     Modal: Modal$1,
     listener: Listener$1,
     network: network$9,
+    pluginToken: PluginToken.get,
     init: init$1a,
     task: task$3,
     working: function working() {
@@ -23385,7 +23476,11 @@
       value: '',
       layout: 'nums',
       keyboard: 'lampa',
-      password: true
+      password: true,
+      confirmOnly: true,
+      onCancel: function onCancel() {
+        return call('');
+      }
     }, call);
   }
   /**
@@ -42682,6 +42777,7 @@
         vlc: 'vlc://${furl}',
         nplayer: 'nplayer-${furl}',
         infuse: 'infuse://x-callback-url/play?url=${url}',
+        movento: 'movento://x-callback-url/play?url=${url}',
         senplayer: 'senplayer://x-callback-url/play?url=${url}',
         vidhub: 'open-vidhub://x-callback-url/play?url=${url}',
         svplayer: 'svplayer://x-callback-url/stream?url=${url}',
@@ -42698,6 +42794,7 @@
         iina: 'iina://weblink?url=${url}',
         nplayer: 'nplayer-${_url}',
         infuse: 'infuse://x-callback-url/play?url=${url}',
+        movento: 'movento://x-callback-url/play?url=${url}',
         vidhub: 'open-vidhub://x-callback-url/play?url=${url}',
         senplayer: 'senplayer://x-callback-url/play?url=${url}'
       }, null, launchInner);
@@ -42708,6 +42805,7 @@
       launchExternalPlayer(data, player_need, {
         vlc: 'vlc-x-callback://x-callback-url/stream?url=${url}',
         infuse: "infuse://x-callback-url/play?x-success=".concat(apple_tv_client, "://infuseDidFinish&x-error=").concat(apple_tv_client, "://infuseDidFail&url=${url}&playlist=${playlist}"),
+        movento: 'movento://x-callback-url/play?url=${url}',
         senplayer: 'SenPlayer://x-callback-url/play?url=${url}',
         vidhub: 'open-vidhub://x-callback-url/play?url=${url}',
         svplayer: 'svplayer://x-callback-url/stream?url=${url}',
@@ -47589,7 +47687,9 @@
                 value: _this2.data[a.change] || '',
                 free: true,
                 nosave: true,
-                nomic: true
+                nomic: true,
+                confirmOnly: true,
+                onCancel: back
               }, function (new_value) {
                 if (new_value) {
                   _this2.data[a.change] = new_value;
@@ -48300,7 +48400,8 @@
           value: '',
           free: true,
           nosave: true,
-          nomic: true
+          nomic: true,
+          confirmOnly: true
         }, function (new_value) {
           _this2.onAdd(new_value);
         });
@@ -50888,7 +50989,11 @@
               nosave: true,
               textarea: true,
               align: Platform.screen('mobile') ? 'top' : 'center',
-              keyboard: 'integrate'
+              keyboard: 'integrate',
+              confirmOnly: true,
+              onCancel: function onCancel() {
+                rules_html.remove();
+              }
             }, function (new_value) {
               rules_html.remove();
               add_value = new_value;
@@ -53177,7 +53282,8 @@
       views[element.id] = {
         view: view,
         duration: view.duration,
-        server: serverView ? serverView.timecode || 0 : 0
+        server: serverView ? serverView.timecode || 0 : 0,
+        element: element
       };
       if (view.percent > 0) scroll_to_element = item;
       element.subtitles = parseSubs(element.path, params.files);
@@ -53351,7 +53457,7 @@
       document.removeEventListener('visibilitychange', viewed_listener);
 
       viewed_listener = function viewed_listener() {
-        if (!document.hidden) refreshViewed(views);
+        if (!document.hidden) refreshViewed(views, params);
       };
 
       document.addEventListener('visibilitychange', viewed_listener);
@@ -53360,10 +53466,13 @@
     if (scroll_to_element) Controller.collectionFocus(scroll_to_element, Modal.scroll().render());
   }
 
-  function refreshViewed(views) {
+  function refreshViewed(views, params) {
     if (!Storage.field('torrserver_tracktimecode') || !SERVER.hash) return;
     Torserver.viewed(SERVER.hash, function (viewed) {
-      (viewed || []).forEach(function (sv) {
+      var last;
+      (viewed || []).slice().sort(function (a, b) {
+        return a.file_index - b.file_index;
+      }).forEach(function (sv) {
         var item = views[sv.file_index];
         var time = sv.timecode || 0;
         if (!item || time === item.server) return;
@@ -53372,7 +53481,14 @@
         if (!view.duration) view.duration = item.duration;
         view.time = time;
         if (view.duration > 0) view.percent = Math.min(100, Math.round(view.time / view.duration * 100));
-        Timeline$2.update(view);
+        Timeline$2.update(view); // the last played episode is the one with the highest file index among the updated ones
+
+        if (!last || item.element.id > last.id) last = item.element;
+      });
+      if (last) Lampa.Listener.send('torrent_file', {
+        type: 'onviewed',
+        element: last,
+        params: params
       });
     }, function () {});
   }
@@ -54777,7 +54893,7 @@
     }
 
     function open(e) {
-      if (e.type == 'onenter') {
+      if (e.type == 'onenter' || e.type == 'onviewed') {
         var open_movie = e.params.movie || {};
         if (open_movie.id == movie.id) _self.listener.send('open', e);
       }
@@ -61709,8 +61825,7 @@
             _this.listener.send('enter');
           });
           buttons.find('.simple-keyboard-buttons__cancel').on('click', function () {
-            _this.value('');
-
+            if (params.confirmOnly !== true) _this.value('');
             Controller.back();
           });
           $('.simple-keyboard').append(buttons);
@@ -62038,8 +62153,10 @@
       input_value = '';
   /**
    * Заустить редактор
-   * @param {{title:string, value:string, free:boolean, nosave:boolean}} params 
-   * @param {function} call 
+   * @param {{title:string, value:string, free:boolean, nosave:boolean}} params
+   * @param {boolean} [params.confirmOnly=false] - передавать значение только при подтверждении
+   * @param {function} [params.onCancel] - вызывается при отмене ввода в режиме confirmOnly
+   * @param {function} call - получает значение при подтверждении или при закрытии без confirmOnly
    */
 
   function edit(params, call) {
@@ -62131,8 +62248,13 @@
       });
     });
     keyboard.listener.follow('back', function () {
-      back();
-      call(input_value);
+      if (params.confirmOnly === true) {
+        back(opened_from == 'select' ? 'settings_component' : opened_from);
+        if (params.onCancel) params.onCancel();
+      } else {
+        back();
+        call(input_value);
+      }
     });
     keyboard.create();
     keyboard.value(params.value);
@@ -62146,10 +62268,11 @@
 
 
   function back() {
+    var fallback = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 'settings_component';
     destroy$1(); // Ввод из открытого окна (например, модалки плагина) возвращает фокус в окно, а не в настройки
 
     var top = Controller.windowTop();
-    Controller.toggle(top && top.name == opened_from ? top.name : 'settings_component');
+    Controller.toggle(top && top.name == opened_from ? top.name : fallback);
   }
   /**
    * Уничтожить
@@ -62250,6 +62373,7 @@
         'inner': '#{settings_param_player_inner}',
         'iina': 'IINA',
         'infuse': 'Infuse',
+        'movento': 'Movento',
         'vidhub': 'Vidhub',
         'mpv': 'MPV',
         'nplayer': 'nPlayer',
@@ -62260,6 +62384,7 @@
         'inner': '#{settings_param_player_inner}',
         'iina': 'IINA',
         'infuse': 'Infuse',
+        'movento': 'Movento',
         'vidhub': 'Vidhub',
         'mpv': 'MPV',
         'nplayer': 'nPlayer',
@@ -62270,6 +62395,7 @@
         'inner': '#{settings_param_player_inner}',
         'iina': 'IINA',
         'infuse': 'Infuse',
+        'movento': 'Movento',
         'vidhub': 'Vidhub',
         'mpv': 'MPV',
         'nplayer': 'nPlayer',
@@ -62283,6 +62409,7 @@
         'vlc': 'VLC',
         'nplayer': 'nPlayer',
         'infuse': 'Infuse',
+        'movento': 'Movento',
         'vidhub': 'Vidhub',
         'svplayer': 'SVPlayer',
         'tracyplayer': 'TracyPlayer',
@@ -62294,6 +62421,7 @@
         'vlc': 'VLC',
         'nplayer': 'nPlayer',
         'infuse': 'Infuse',
+        'movento': 'Movento',
         'svplayer': 'SVPlayer',
         'tracyplayer': 'TracyPlayer',
         'senplayer': 'SenPlayer'
@@ -62304,6 +62432,7 @@
         'vlc': 'VLC',
         'nplayer': 'nPlayer',
         'infuse': 'Infuse',
+        'movento': 'Movento',
         'vidhub': 'Vidhub',
         'svplayer': 'SVPlayer',
         'tracyplayer': 'TracyPlayer',
@@ -62317,6 +62446,7 @@
         'tvosSelect': '#{settings_param_player_outside}',
         'vlc': 'VLC',
         'infuse': 'Infuse',
+        'movento': 'Movento',
         'senplayer': 'SenPlayer',
         'vidhub': 'Vidhub',
         'inner': '#{settings_param_player_inner}',
@@ -62329,6 +62459,7 @@
         'tvosSelect': '#{settings_param_player_outside}',
         'vlc': 'VLC',
         'infuse': 'Infuse',
+        'movento': 'Movento',
         'senplayer': 'SenPlayer',
         'vidhub': 'Vidhub',
         'inner': '#{settings_param_player_inner}',
@@ -62339,6 +62470,7 @@
         'tvos': '#{settings_param_player_inner_tvos} tvOS Universal',
         'tvosSelect': '#{settings_param_player_outside}',
         'infuse': 'Infuse',
+        'movento': 'Movento',
         'senplayer': 'SenPlayer',
         'vidhub': 'Vidhub',
         'vlc': 'VLC',
@@ -62450,6 +62582,7 @@
           elem: elem,
           name: name,
           nomic: true,
+          confirmOnly: true,
           value: elem.data('string') ? Storage.value(name, defaults[name]) : Storage.get(name, defaults[name]) + ''
         }, function (new_value) {
           Storage.set(name, new_value);
@@ -62467,7 +62600,8 @@
 
       if (type == 'add') {
         Input.edit({
-          value: ''
+          value: '',
+          confirmOnly: true
         }, function (new_value) {
           if (new_value && Storage.add(name, new_value)) {
             displayAddItem(elem, new_value);
@@ -71569,8 +71703,8 @@
     console.log('App', 'is PWA:', Utils$1.isPWA());
     console.log('App', 'platform:', Storage.get('platform', 'noname'));
     console.log('App', 'version:', object$2.app_version);
-    console.log('App', 'build date:', '2026-12-13 09:02');
-    console.log('App', 'hash', '836d47cb21c1b4b124dcea35f8330471');
+    console.log('App', 'build date:', '2026-12-18 16:06');
+    console.log('App', 'hash', '80f92e5289a694472a5ee31f2e8d6a1a');
     console.log('App', 'location:', location.href); // Записываем uid
 
     if (!Storage.get('lampa_uid', '')) Storage.set('lampa_uid', Utils$1.uid()); // Ренедрим лампу
