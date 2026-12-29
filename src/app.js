@@ -2888,8 +2888,8 @@
   var object$2 = {
     author: 'Yumata',
     github: 'https://github.com/yumata/lampa-source',
-    css_version: '3.5.7',
-    app_version: '3.5.7',
+    css_version: '3.5.8',
+    app_version: '3.5.8',
     cub_site: 'cub.best',
     apk_link_download: 'https://github.com/lampa-app/LAMPA/releases/download/v1.12.3/app-lite-release.apk'
   };
@@ -3430,7 +3430,7 @@
 
   var html$1I = "<div class=\"files\">\n    <div class=\"files__left\">\n        <div class=\"full-start__poster selector\">\n            <img src=\"{img}\" class=\"full-start__img\" />\n        </div>\n\n        <div class=\"files__info\">\n            <div class=\"files__title\">{title}</div>\n            <div class=\"files__title-original\">{original_title}</div>\n        </div>\n    </div>\n    <div class=\"files__body\">\n        \n    </div>\n</div>";
 
-  var html$1H = "<div class=\"about\">\n    <div>#{about_text}</div>\n\n\n    <div class=\"overhide\">\n        <div class=\"about__contacts\">\n            <div>\n                <small>#{about_channel}</small><br>\n                @lampa_channel\n            </div>\n\n            <div>\n                <small>#{about_group}</small><br>\n                @lampa_group\n            </div>\n\n            <div>\n                <small>#{about_version}</small><br>\n                <span class=\"version_app\"></span>\n            </div>\n\n            <div class=\"hide platform_android\">\n                <small>#{about_version} Android APK</small><br>\n                <span class=\"version_android\"></span>\n            </div>\n\n            <div>\n                <small>Hash</small><br>\n                <span>f502b8f8c8d3ec14a7c198dcb6cadb3c</span>\n            </div>\n\n            <div>\n                <small>Builded</small><br>\n                <span>2026-12-28 09:56</span>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"about__rules\">\n        <h3>#{termsofuse_t_01}</h3>\n\n        <p>#{termsofuse_t_02}</p>\n\n        <ol>\n            <li>\n                <h6>#{termsofuse_t_03}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_04}</p></li>\n\n                    <li><p>#{termsofuse_t_05}</p></li>\n\n                    <li><p>#{termsofuse_t_06}</p></li>\n\n                    <li><p>#{termsofuse_t_07}</p></li>\n                </ol>\n                \n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_08}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_09}</p></li>\n                    <li><p>#{termsofuse_t_10}</p></li>\n                </ol>\n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_11}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_12}</p></li>\n                    <li><p>#{termsofuse_t_13}</p></li>\n                </ol>\n            </li>\n        </ol>\n    </div>\n</div>";
+  var html$1H = "<div class=\"about\">\n    <div>#{about_text}</div>\n\n\n    <div class=\"overhide\">\n        <div class=\"about__contacts\">\n            <div>\n                <small>#{about_channel}</small><br>\n                @lampa_channel\n            </div>\n\n            <div>\n                <small>#{about_group}</small><br>\n                @lampa_group\n            </div>\n\n            <div>\n                <small>#{about_version}</small><br>\n                <span class=\"version_app\"></span>\n            </div>\n\n            <div class=\"hide platform_android\">\n                <small>#{about_version} Android APK</small><br>\n                <span class=\"version_android\"></span>\n            </div>\n\n            <div>\n                <small>Hash</small><br>\n                <span>3f1cea2a1fc42133fe3fa17840c93591</span>\n            </div>\n\n            <div>\n                <small>Builded</small><br>\n                <span>2026-12-29 10:41</span>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"about__rules\">\n        <h3>#{termsofuse_t_01}</h3>\n\n        <p>#{termsofuse_t_02}</p>\n\n        <ol>\n            <li>\n                <h6>#{termsofuse_t_03}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_04}</p></li>\n\n                    <li><p>#{termsofuse_t_05}</p></li>\n\n                    <li><p>#{termsofuse_t_06}</p></li>\n\n                    <li><p>#{termsofuse_t_07}</p></li>\n                </ol>\n                \n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_08}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_09}</p></li>\n                    <li><p>#{termsofuse_t_10}</p></li>\n                </ol>\n            </li>\n\n            <li>\n                <h6>#{termsofuse_t_11}</h6>\n\n                <ol>\n                    <li><p>#{termsofuse_t_12}</p></li>\n                    <li><p>#{termsofuse_t_13}</p></li>\n                </ol>\n            </li>\n        </ol>\n    </div>\n</div>";
 
   var html$1G = "<div class=\"error\">\n    <div class=\"error__ico\"></div>\n    <div class=\"error__body\">\n        <div class=\"error__title\">{title}</div>\n        <div class=\"error__text\">{text}</div>\n    </div>\n</div>";
 
@@ -4490,10 +4490,11 @@
     if (keycode == 415 || keycode == 71 || keycode == philipse.play) {
       Controller.trigger('play');
     } //Samsung stop
-    //70 - Samsung orsay
+    //178 - браузер, Android
+    //70 - Samsung orsay, на обычной клавиатуре это буква F
 
 
-    if (keycode == 413 || keycode == philipse.stop || keycode == 70) {
+    if (keycode == 413 || keycode == 178 || keycode == philipse.stop || keycode == 70 && Platform.is('orsay')) {
       Controller.trigger('stop');
     } //69 - Samsung orsay
 
@@ -8249,6 +8250,9 @@
         Controller.back();
       }, 200);
     });
+    Lampa.Listener.follow('resize_end', function () {
+      if (opened$4()) maxHeight();
+    });
     $('body').append(html$p);
   }
   /**
@@ -8375,10 +8379,20 @@
     });
     toggle$e();
   }
+  /**
+   * Ограничивает высоту списка, на узком экране селект открывается снизу
+   * @returns {void}
+   */
+
+
+  function maxHeight() {
+    html$p.find('.selectbox__body').css('max-height', window.innerWidth <= 480 ? window.innerHeight * 0.6 : 'unset');
+  }
 
   function open$a() {
     $('body').toggleClass('selectbox--open', true);
-    html$p.find('.selectbox__body').addClass('layer--wheight').css('max-height', window.innerWidth <= 480 ? window.innerHeight * 0.6 : 'unset').data('mheight', html$p.find('.selectbox__head'));
+    html$p.find('.selectbox__body').addClass('layer--wheight').data('mheight', html$p.find('.selectbox__head'));
+    maxHeight();
     html$p.addClass('animate');
     Activity.mixState('select=open');
   }
@@ -14886,7 +14900,7 @@
    */
 
 
-  function progress(history, counts) {
+  function progress$1(history, counts) {
     var card = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : {};
     var by_season = {};
     var watched = 0;
@@ -15175,7 +15189,7 @@
 
   var Info = {
     seasons: seasons$3,
-    progress: progress,
+    progress: progress$1,
     fromTimeline: fromTimeline,
     merge: merge$2,
     next: next$1,
@@ -24038,6 +24052,10 @@
         Activity.mixState();
         listener$f.send('close');
       }
+    }); // Раздел и главный список: главный может быть отсоединён, пока открыт раздел
+
+    Lampa.Listener.follow('resize_end', function () {
+      _main.render().add(body$2.children()).css('max-height', window.innerWidth <= 480 ? window.innerHeight * 0.6 : 'unset');
     });
     ParentalControl.add('settings', {
       title: 'title_settings'
@@ -26652,9 +26670,7 @@
     Html.elem('rewind_touch').on('touchstart', function (e) {
       var point = e.originalEvent.touches[0] || e.originalEvent.changedTouches[0];
       touch = {
-        now: percent$1({
-          clientX: Html.elem('position').width()
-        }) * 100,
+        now: progress() * 100,
         from: percent$1(point) * 100
       };
       touch.move = touch.from;
@@ -26866,6 +26882,15 @@
       },
       back: toPlayer
     });
+  }
+  /**
+   * Доля просмотренного по ширине полосы прогресса
+   * @returns {number} от 0 до 1
+   */
+
+
+  function progress() {
+    return Math.min(1, Html.elem('position').width() / Html.elem('timeline').width()) || 0;
   }
   /**
    * Рассчитать проценты
@@ -43990,6 +44015,15 @@
     });
   }
   /**
+   * Название для внешнего плеера: имя файла без папок. В title слеш - часть названия ("Fate/Zero").
+   */
+
+
+  function externalFileName(data) {
+    var name = data.path ? String(data.path).split('/').pop() : data.title;
+    return Utils$1.clearHtmlTags(name || '').trim();
+  }
+  /**
    * VidHub /play: позиция в секундах. 0 не шлём, чтобы плеер не сбрасывал свой resume.
    * https://vidhub.okaapps.com/3rd-party-app-integration/
    */
@@ -44015,7 +44049,7 @@
     var query = 'url=' + encodeURIComponent(Torserver.toPlayUrl(data.url));
     var position = vidhubResumeSeconds(data);
     if (position > 0) query += '&position=' + position;
-    var filename = Utils$1.clearHtmlTags(data.path || data.title || '').trim();
+    var filename = externalFileName(data);
     if (filename) query += '&filename=' + encodeURIComponent(filename);
     var sub = data.subtitles && data.subtitles[0] && data.subtitles[0].url;
     if (sub) query += '&sub=' + encodeURIComponent(String(sub).replace('&preload', '&play'));
@@ -44049,8 +44083,7 @@
     var query = 'url=' + encodeURIComponent(Torserver.toPlayUrl(data.url));
     var position = senplayerResumeSeconds(data);
     if (position > 0) query += '&position=' + position;
-    var raw = Utils$1.clearHtmlTags(data.path || data.title || '').trim();
-    var name = raw.split('/').pop();
+    var name = externalFileName(data);
     if (name) query += '&name=' + encodeURIComponent(name);
     var sub = data.subtitles && data.subtitles[0] && data.subtitles[0].url;
     if (sub) query += '&sub=' + encodeURIComponent(String(sub).replace('&preload', '&play'));
@@ -44085,8 +44118,7 @@
     var query = 'url=' + encodeURIComponent(Torserver.toPlayUrl(data.url));
     var position = nativePlayerResumeSeconds(data);
     if (position > 0) query += '&position=' + position;
-    var raw = Utils$1.clearHtmlTags(data.path || data.title || '').trim();
-    var filename = raw.split('/').pop();
+    var filename = externalFileName(data);
     if (filename) query += '&filename=' + encodeURIComponent(filename);
 
     if (Array.isArray(data.subtitles)) {
@@ -44632,7 +44664,7 @@
 
   function init$G() {
     Storage.listener.follow('change', function (event) {
-      if (event.name == 'background' || event.name == 'background_type') resize$1();
+      if (event.name == 'background' || event.name == 'background_type') resize$2();
     });
     Keypad.listener.follow('keydown', function () {
       key_time = Date.now();
@@ -44667,7 +44699,7 @@
     });
     Lampa.Listener.follow('resize_end', function () {
       html$b[0].style.opacity = 1;
-      resize$1();
+      resize$2();
     });
     html$b[0].toggleClass('hide', !Storage.field('background'));
   }
@@ -44833,7 +44865,7 @@
    */
 
 
-  function resize$1() {
+  function resize$2() {
     background.one.canvas[0].width = window.screen_width;
     background.one.canvas[0].height = window.screen_height;
     background.two.canvas[0].width = window.screen_width;
@@ -44975,7 +45007,7 @@
   var Background = {
     render: render$6,
     change: change,
-    update: resize$1,
+    update: resize$2,
     init: init$G,
     immediately: immediately,
     theme: theme
@@ -45001,7 +45033,7 @@
         Lampa.Listener.send('resize_end');
       }, 100);
     });
-    var follow = ['animation', 'mask', 'card_interfice_poster', 'glass_style', 'black_style', 'glass_opacity', 'card_interfice_cover', 'advanced_animation', 'light_version', 'keyboard_type', 'menu_always'];
+    var follow = ['animation', 'mask', 'card_interfice_poster', 'glass_style', 'black_style', 'glass_opacity', 'card_interfice_cover', 'advanced_animation', 'light_version', 'keyboard_type', 'menu_always', 'background_type'];
     Storage.listener.follow('change', function (event) {
       if (event.name == 'interface_size') {
         size();
@@ -45189,6 +45221,7 @@
     $('body').toggleClass('light--version', Storage.field('light_version'));
     $('body').toggleClass('system--keyboard', Storage.field('keyboard_type') == 'lampa' ? false : true);
     $('body').toggleClass('menu--always', Platform.screen('tv') && Storage.field('menu_always'));
+    $('body').toggleClass('background--image', Storage.field('background_type') == 'poster');
     $('body').removeClass('glass--style-opacity--easy glass--style-opacity--medium glass--style-opacity--blacked');
     if (Storage.field('glass_style')) $('body').addClass('glass--style-opacity--' + Storage.field('glass_opacity'));
     Background.theme(Storage.field('black_style') ? 'black' : 'reset');
@@ -45841,7 +45874,9 @@
 
     if (params.buttons) buttons$1();
     $('body').append(html$a);
-    max();
+    max(); // Повторная подписка той же функции игнорируется
+
+    Lampa.Listener.follow('resize_end', resize$1);
     listener$6.send('fullshow', {
       active: active$4,
       html: html$a
@@ -45873,6 +45908,19 @@
     }
 
     _scroll.render().find('.scroll__content').css('max-height', Math.round(height) + 'px');
+  }
+  /**
+   * Пересчитывает высоту после смены размера экрана
+   * @returns {void}
+   */
+
+
+  function resize$1() {
+    if (!_opened) return; // Убираем прошлые размеры, чтобы max() считал как при открытии
+
+    _scroll.render().css('height', '').find('.scroll__content').css('max-height', '');
+
+    max();
   }
 
   function buttons$1() {
@@ -46016,7 +46064,9 @@
       last$1 = frame.last;
       win = frame.win;
       html$a.removeClass('hide');
-      _opened = true;
+      _opened = true; // Пока окно было скрыто, экран могли повернуть
+
+      resize$1();
       register();
     }
 
@@ -54704,6 +54754,20 @@
     return Boolean(focused && focused.classList.contains('search__input') && keyboard.stepCaret(direction));
   }
   /**
+   * Стереть символ, пока фокус в строке. На пустой текст фокус не встаёт, поэтому после последнего символа
+   * возвращаем его на клавиатуру
+   * @param {jQuery} html - окно
+   * @param {Keyboard} keyboard
+   */
+
+
+  function erase$2(html, keyboard) {
+    var field = html.find('.search__input');
+    if (!field.hasClass('filled')) return;
+    keyboard.erase();
+    if (!field.hasClass('filled')) keyboard.toggle();
+  }
+  /**
    * Перевести фокус с клавиатуры в строку: на текст или кнопку голоса, что ближе.
    * На тексте «Влево» и «Вправо» двигают курсор, с края ведут на соседнюю кнопку. «Вниз» и OK возвращают на клавиатуру
    * @param {jQuery} html - окно
@@ -54740,6 +54804,10 @@
       down: function down() {
         keyboard.toggle();
       },
+      // STOP на пульте
+      stop: function stop() {
+        erase$2(html, keyboard);
+      },
       back: function back() {
         keyboard.listener.send('back');
       }
@@ -54751,6 +54819,7 @@
     create: create$7,
     text: text$2,
     step: step$1,
+    erase: erase$2,
     toggle: toggle$4
   };
 
@@ -56202,6 +56271,7 @@
    * @param {object} params
    * @param {jQuery} [params.bar] - вся строка ввода, если её кнопки участвуют в навигации вместе с запросами
    * @param {function} params.step - сдвинуть курсор в тексте, возвращает false, если двигать нечего
+   * @param {function} params.erase - стереть символ в тексте
    */
 
   function History(params) {
@@ -56344,6 +56414,10 @@
           if (params.step(-1)) return;
           if (Navigator.canmove('left')) Navigator.move('left');else _this4.listener.send('left');
         },
+        // STOP на пульте
+        stop: function stop() {
+          params.erase();
+        },
         back: function back() {
           _this4.listener.send('back');
         }
@@ -56480,6 +56554,9 @@
       bar: keyboard$1.system() ? false : search$1.find('.search__bar'),
       step: function step(direction) {
         return Bar.step(keyboard$1, direction);
+      },
+      erase: function erase() {
+        return Bar.erase(search$1, keyboard$1);
       }
     });
     history.create();
@@ -64199,7 +64276,7 @@
             } else if (button === '{SPACE}') {
               _this._edit(Caret.insert(_keyboard.getInput(), _this.caret(), ' '));
             } else if (button === '{BKSP}') {
-              _this._edit(Caret.erase(_keyboard.getInput(), _this.caret()));
+              _this.erase();
             } else if (button === '{ENTER}' || button === '{SEARCH}') {
               _this.listener.send('enter');
             }
@@ -64346,6 +64423,14 @@
       if (to === from) return false;
       this.moveCaret(to);
       return true;
+    };
+    /**
+     * Стереть символ слева от курсора. Только для клавиш lampa, в системном поле стирает система
+     */
+
+
+    this.erase = function () {
+      if (!simple && this.caret() > 0) this._edit(Caret.erase(_keyboard.getInput(), this.caret()));
     };
     /**
      * Правка на месте курсора
@@ -64533,6 +64618,10 @@
         },
         right: function right() {
           _this4._horizontal('right');
+        },
+        // STOP на пульте
+        stop: function stop() {
+          _this4.erase();
         },
         back: function back() {
           _this4.listener.send('back');
@@ -74371,8 +74460,8 @@
     console.log('App', 'is PWA:', Utils$1.isPWA());
     console.log('App', 'platform:', Storage.get('platform', 'noname'));
     console.log('App', 'version:', object$2.app_version);
-    console.log('App', 'build date:', '2026-12-28 09:56');
-    console.log('App', 'hash', 'f502b8f8c8d3ec14a7c198dcb6cadb3c');
+    console.log('App', 'build date:', '2026-12-29 10:41');
+    console.log('App', 'hash', '3f1cea2a1fc42133fe3fa17840c93591');
     console.log('App', 'location:', location.href); // Записываем uid
 
     if (!Storage.get('lampa_uid', '')) Storage.set('lampa_uid', Utils$1.uid()); // Ренедрим лампу
